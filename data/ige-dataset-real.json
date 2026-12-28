@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T13:44:16.499666+00:00",
+    "generated_at": "2026-12-28T15:00:30.787474+00:00",
     "methodology_version": "3.0",
     "pillar_weights": {
       "economic": 0.4,
@@ -16,32 +16,32 @@
     "sources": {
       "inflation": {
         "name": "World Bank WDI FP.CPI.TOTL.ZG",
-        "fetched": "2026-12-21T13:43:53.630673+00:00",
+        "fetched": "2026-12-28T15:00:09.691076+00:00",
         "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000&page=1"
       },
       "gdp_growth": {
         "name": "World Bank NY.GDP.PCAP.KD.ZG",
-        "fetched": "2026-12-21T13:43:53.745111+00:00",
+        "fetched": "2026-12-28T15:00:09.842678+00:00",
         "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD.ZG?format=json&per_page=20000&page=1"
       },
       "unemployment": {
         "name": "World Bank SL.UEM.TOTL.ZS",
-        "fetched": "2026-12-21T13:43:53.870190+00:00",
+        "fetched": "2026-12-28T15:00:09.960872+00:00",
         "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?format=json&per_page=20000&page=1"
       },
       "debt": {
         "name": "World Bank GC.DOD.TOTL.GD.ZS + IMF WEO GGXWDG_NGDP",
-        "fetched": "2026-12-21T13:43:53.983910+00:00",
+        "fetched": "2026-12-28T15:00:10.102868+00:00",
         "url": "https://api.worldbank.org/v2/country/all/indicator/GC.DOD.TOTL.GD.ZS?format=json&per_page=20000&page=1"
       },
       "conflict": {
         "name": "UCDP/PRIO BRD",
-        "fetched": "2026-12-21T13:43:57.984871+00:00",
+        "fetched": "2026-12-28T15:00:12.696386+00:00",
         "url": "https://ucdp.uu.se/downloads/organizedviolencecy/organizedviolencecy-261-csv.zip"
       },
       "governance": {
         "name": "Transparency International CPI via OWID (2012–2024)",
-        "fetched": "2026-12-21T13:43:55.821624+00:00",
+        "fetched": "2026-12-28T15:00:11.229065+00:00",
         "url": "https://ourworldindata.org/grapher/ti-corruption-perception-index.csv?v=1&csvType=full&useColumnShortNames=true"
       }
     },
